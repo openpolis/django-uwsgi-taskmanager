@@ -13,7 +13,7 @@ if TYPE_CHECKING:
 
 
 try:
-    import slack_sdk
+    import slack_sdk as slack
 except ImportError:  # pragma: no cover
     slack = None
 
