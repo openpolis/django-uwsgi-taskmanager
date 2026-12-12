@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [unreleased]
 
+## [2.3.6]
+### Fixed
+- Slack notifications: `slack_sdk` imported as `slack`. Version 2.3.5 imported `slack_sdk` but used the
+  undefined name `slack`, so Django stopped at startup with a `NameError` when a Slack handler was configured
+
 ## [2.2.14]
 ### Fixed
 - `restart_despooled_tasks` management task fixed (non-existing start method substituted by launch) 
